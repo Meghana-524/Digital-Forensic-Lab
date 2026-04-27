@@ -1,0 +1,37 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "on-background": "#e4e1e9",
+        "surface-container-highest": "#35343a",
+        "surface-bright": "#39383e",
+        "on-error": "#690005",
+        "primary-container": "#00f5ff",
+        "error": "#ffb4ab",
+        "outline-variant": "#3a494a",
+        "error-container": "#93000a",
+        "surface-container-high": "#2a292f",
+        "primary": "#e9feff",
+        "on-surface": "#e4e1e9",
+        "surface-container-lowest": "#0e0e13",
+        "surface-container-low": "#1b1b20",
+        "background": "#131318",
+        "outline": "#849495",
+      },
+      fontFamily: {
+        "label-caps": ["Space Grotesk", "sans-serif"],
+        "data-mono": ["monospace"],
+        "headline-md": ["Space Grotesk", "sans-serif"],
+        "headline-lg": ["Space Grotesk", "sans-serif"],
+        "body-md": ["Inter", "sans-serif"]
+      }
+    },
+  },
+  plugins: [],
+}
